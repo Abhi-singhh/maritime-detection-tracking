@@ -1,0 +1,11 @@
+venv/
+runs/
+Singapore-maritime-5/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.mp4
+tracked_frame_*.jpg
+.idea/
+.DS_Store
+yolov8n.pt
